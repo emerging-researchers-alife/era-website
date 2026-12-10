@@ -2,63 +2,66 @@ import { UserGroupIcon, CalendarIcon, BookOpenIcon, ArrowTopRightOnSquareIcon } 
 import { SectionHeading } from '../components/ui';
 import { BoardMemberCard, type BoardMember } from '../components/about';
 
-// Board member data - updated December 2024
 const boardMembers: BoardMember[] = [
   {
-    name: 'Ane Kristine Espeseth',
+    name: 'Harald Michael Ludwig',
     role: 'General Chair',
-    affiliation: 'University of Oslo, Norway',
+    affiliation: 'TU Wien, Machine Learning Research Unit',
   },
   {
     name: 'Piotr Walas',
     role: 'Vice Chair',
-    affiliation: 'University of Warsaw, Poland',
-  },
-  {
-    name: 'Martha Emerson',
-    role: 'Equity Chair',
-    affiliation: 'University of Washington, USA',
-  },
-  {
-    name: 'Earnest Kota Carr',
-    role: 'Vice Equity Chair',
-    affiliation: 'The University of Tokyo, Japan',
-  },
-  {
-    name: 'Amahury J. L. Díaz',
-    role: 'Communications Chair',
-    affiliation: 'State University of New York, USA',
+    affiliation: 'Warsaw University of Technology, AI Division',
   },
   {
     name: 'Ben Gaskin',
     role: 'ISAL Board Representative',
-    affiliation: 'University of Sydney, Australia',
+    affiliation: 'University of Sydney',
   },
   {
-    name: 'Harald Michael Ludwig',
-    role: 'Lead Conference Chair',
-    affiliation: 'TU Wien, Machine Learning Research Unit, Austria',
+    name: 'Martha Emerson',
+    role: 'Equity Chair',
+    affiliation: 'University of Washington',
+  },
+  {
+    name: 'Earnest Kota Carr',
+    role: 'Vice Equity Chair',
+    affiliation: 'The University of Tokyo',
   },
   {
     name: 'Iliya Zhechev',
-    role: 'Conference Chair',
-    affiliation: 'Redis/Sofia University, Bulgaria',
+    role: 'Lead Conference Chair',
+    affiliation: 'Sofia University',
   },
   {
-    name: 'Adam Rostowski',
+    name: 'Dominik Woiwode',
     role: 'Conference Chair',
-    affiliation: 'University of Sussex',
+    affiliation: 'University of Hannover',
+  },
+  {
+    name: 'Amanda Bowerman',
+    role: 'Conference Chair',
+    affiliation: 'University of Oslo, Center for Computing in Science Education (CCSE), Center for Interdisciplinary Education (INTED)',
+  },
+  {
+    name: 'Amahury J. L. Díaz',
+    role: 'Communications Chair',
+    affiliation: 'State University of New York at Binghamton, SSIE',
   },
   {
     name: 'Andy Walsh',
     role: 'Lead Digital Events Chair',
-    affiliation: 'Health Monitoring Systems, Inc, USA',
+    affiliation: 'Health Monitoring Systems, Inc',
   },
   {
-    name: 'Robin "Verity" Vabolis',
+    name: 'Olúfẹ́mi Ọlọ́ba',
     role: 'Digital Events Chair',
-    affiliation: 'Hitherto AI, Inc., USA',
-    initials: 'RVV',
+    affiliation: 'Afe Babalola University',
+  },
+  {
+    name: 'Joseph La Delfa',
+    role: 'Digital Events Chair',
+    affiliation: 'RMIT University / KTH Royal Institute of Technology',
   },
 ];
 
